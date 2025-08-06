@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-openai
+langgraph>=0.2.0
+qdrant-client
+pypdf
+pyowm
+python-dotenv
+langchain-community
